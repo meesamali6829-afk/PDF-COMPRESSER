@@ -1,0 +1,33 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/compress-image",
+      "destination": "/compress-image.html"
+    },
+    {
+      "source": "/compress-image-to-100kb",
+      "destination": "/compress-image-to-100kb.html"
+    },
+    {
+      "source": "/compress-pdf-to-100kb",
+      "destination": "/compress-pdf-to-100kb.html"
+    },
+    {
+      "source": "/compress-pdf-to-200kb",
+      "destination": "/compress-pdf-to-200kb.html"
+    },
+    {
+      "source": "/jpg-to-png",
+      "destination": "/jpg-to-png.html"
+    },
+    {
+      "source": "/merge-pdf",
+      "destination": "/merge-pdf.html"
+    },
+    {
+      "source": "/png-to-jpg",
+      "destination": "/png-to-jpg.html"
+    }
+  ]
+}
